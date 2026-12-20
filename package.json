@@ -1,0 +1,55 @@
+{
+  "name": "tusklocal",
+  "version": "1.0.0",
+  "description": "Local OpenAI- and Anthropic-compatible API gateway for Tusk Central AI free guest chat (new.tusksearch.com). Free local LLM API with streaming and tool calls, no paid keys.",
+  "keywords": [
+    "tusk",
+    "tusk-ai",
+    "tusk-central",
+    "tuskcentral",
+    "tusksearch",
+    "new.tusksearch.com",
+    "free-ai",
+    "free-api",
+    "no-api-key",
+    "local-llm",
+    "local-api",
+    "openai-compatible",
+    "anthropic-compatible",
+    "openai-api",
+    "anthropic-api",
+    "claude-code",
+    "opencode",
+    "llm-gateway",
+    "api-gateway",
+    "streaming",
+    "sse",
+    "function-calling",
+    "tool-calling",
+    "nodejs",
+    "reverse-engineering"
+  ],
+  "homepage": "https://github.com/KozyPy/tusklocal#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KozyPy/tusklocal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KozyPy/tusklocal/issues"
+  },
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "tusklocal": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test",
+    "test:live": "node scripts/live-smoke.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
